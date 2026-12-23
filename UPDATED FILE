@@ -1,0 +1,42 @@
+}
+.history-item-text {
+  min-width: 0;
+}
+.history-item-name {
+  font-weight: 700;
+  color: var(--text-main);
+  font-size: 0.98rem;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.history-item-time {
+  font-size: 0.78rem;
+  color: var(--text-muted);
+}
+.history-revisit-btn {
+  padding: 7px 12px;
+  border-radius: 10px;
+  border: none;
+  background: var(--pink-main);
+  color: var(--white);
+  font-size: 0.82rem;
+  font-weight: 700;
+  cursor: pointer;
+  flex-shrink: 0;
+  transition: background 0.18s ease;
+}
+.history-revisit-btn:hover {
+  background: var(--pink-dark);
+}
+.history-actions {
+  display: flex;
+  justify-content: center;
+  margin-top: 4px;
+}
+.history-actions .btn {
+  max-width: 220px;
+}
+.hidden {
+  }
+}
